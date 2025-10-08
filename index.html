@@ -3,7 +3,7 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Image Pixel Manipulation</title>
+        <title>Manipulação de Pixels de Imagem</title>
         <style>
             body {
                 font-family: Arial, Helvetica, sans-serif;
@@ -24,12 +24,14 @@
         </style>
     </head>
     <body>
-        <h1>Image Pixel Manipulation</h1>
+        <h1>Manipulação de Pixel de Imagem</h1>
         <input type="file" id="imageLoader" accept="image/*">
         <canvas id="imageCanvas" width="500" height="500"></canvas>
         <div class="controls">
             <button id="zoomIn">Zoom In</button>
             <button id="zoomOut">Zoom Out</button>
+            <button id="grayscaleButton">Converter para Cinza</button>
+            <button id="convertToRGB">converter para RGB</button>
             <label for="colorPicker">Choose Pixel Color: </label>
             <input type="color" id="colorPicker">
         </div>
